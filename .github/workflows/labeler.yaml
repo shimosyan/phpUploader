@@ -18,5 +18,5 @@ permissions:
 
 jobs:
   labeler:
-    uses: shimosyan/.github/.github/workflows/wc-labeler.yaml@d2c775546e84981c2b238f9a7fe69a7eae74cb37 # main
+    uses: shimosyan/.github/.github/workflows/wc-labeler.yaml@c448a26e62eb3799def0bf0c10769668c7642eac # main
     secrets: inherit
