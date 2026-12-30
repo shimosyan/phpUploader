@@ -21,7 +21,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/setup-node@v7.2.0'
-        - 'aquaproj/aqua-installer@v4.1.2'
+        - 'aquaproj/aqua-installer@v4.2.1'
         - 'shivammathur/setup-php@2.41.0'
     '.github/workflows/wc-update-composer-lock.yaml':
         - 'actions/checkout@v7.0.1'
@@ -50,9 +50,9 @@ dependencies:
         commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
-    'aquaproj/aqua-installer@v4.1.2':
-        ref: 'v4.1.2'
-        commit: 'sha1-b8be739961814ee66b9e0d505f4d5de0d2eff047'
+    'aquaproj/aqua-installer@v4.2.1':
+        ref: 'v4.2.1'
+        commit: 'sha1-966f80266c2191b1b85ff936343ebb7b6d5b9ac1'
         owner_id: 95116411
         repo_id: 400140776
     'dorny/paths-filter@v4.0.3':
